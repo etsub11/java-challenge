@@ -1,0 +1,108 @@
+.root {
+    /* The background image is now set programmatically in HelloApplication.java */
+    /* to avoid pathing issues. This rule is intentionally left blank. */
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.app-container {
+    -fx-background-color: linear-gradient(to bottom right, #b3c6ff, #e6f0ff);
+    -fx-background-radius: 40;
+    -fx-padding: 32;
+    -fx-effect: dropshadow(gaussian, rgba(80,80,80,0.18), 24, 0, 0, 12);
+    -fx-border-radius: 40;
+    -fx-border-color: rgba(255,255,255,0.25);
+    -fx-border-width: 2;
+}
+
+/* Search Bar */
+.search-field {
+    -fx-background-radius: 24;
+    -fx-background-color: rgba(255,255,255,0.7);
+    -fx-padding: 14 24;
+    -fx-prompt-text-fill: #888;
+    -fx-font-size: 16px;
+    -fx-border-radius: 24;
+    -fx-border-color: rgba(200,200,200,0.3);
+    -fx-border-width: 1.5;
+}
+
+.search-button {
+    -fx-background-radius: 24;
+    -fx-background-color: linear-gradient(to bottom right, #56ab2f, #a8e063);
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-font-size: 18px;
+    -fx-padding: 14 18;
+    -fx-effect: dropshadow(gaussian, rgba(80,80,80,0.18), 8, 0, 0, 2);
+}
+
+/* Weather Card */
+.weather-card {
+    -fx-background-color: rgba(255,255,255,0.45);
+    -fx-background-radius: 32;
+    -fx-padding: 36;
+    -fx-effect: dropshadow(gaussian, rgba(80,80,80,0.12), 18, 0, 0, 8);
+    -fx-border-radius: 32;
+    -fx-border-color: rgba(255,255,255,0.35);
+    -fx-border-width: 2;
+}
+
+.city-heading {
+    -fx-text-fill: #222;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(255,255,255,0.5), 2, 0, 0, 1);
+}
+
+.temp-text {
+    -fx-text-fill: #222;
+    -fx-font-size: 72px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(255,255,255,0.5), 2, 0, 0, 1);
+}
+
+.weather-condition {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 18px;
+}
+
+.details-text {
+    -fx-text-fill: #d0d0d0;
+    -fx-font-size: 14px;
+}
+
+/* Right side icon placeholder styling */
+.sun-shape {
+    -fx-fill: rgba(255,255,255,0.6);
+}
+
+/* Forecast */
+.forecast-box {
+    -fx-spacing: 10;
+    -fx-alignment: center;
+}
+
+.forecast-day-card {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-background-radius: 20;
+    -fx-padding: 15;
+    -fx-alignment: center;
+    -fx-min-width: 100;
+}
+
+.forecast-day-title {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+.forecast-temp {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.forecast-desc {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 12px;
+}
